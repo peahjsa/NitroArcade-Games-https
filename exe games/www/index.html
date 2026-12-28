@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11141b">
+<title>NitroEXE Test</title>
+<link rel="stylesheet" href="assets/launcher.css">
+<script defer src="assets/launcher.js"></script>
+</head>
+<body>
+<header><a class="brand" href="./"><span class="mark">N</span> Nitro<span>EXE</span></a><span class="muted">Local compatibility lab</span></header>
+<main>
+  <h1>Windows games.<br>One browser.</h1>
+  <p class="lead">Test original game executables using BoxedWine and Wine 11.0.</p>
+  <p id="notice" role="status" hidden></p>
+  <div class="games">
+    <article class="game chipper" data-game="chipper">
+      <div class="art"><div class="letter">C<span>&amp;</span>S</div></div>
+      <div class="content"><span class="status good">Previously played successfully</span>
+      <h2>Chipper &amp; Sons Lumber Co.</h2>
+      <p>Recommended: single-threaded JIT, highest supported audio rate.</p>
+      <div class="settings"><label>Engine<select class="mode"><option value="st-jit">ST-JIT · Recommended</option><option value="mt-jit">MT-JIT · Experimental</option><option value="st">ST · Interpreter</option><option value="mt">MT · Interpreter</option></select></label><label>Audio<select class="freq"><option value="22050">22,050 Hz · High</option><option value="11025">11,025 Hz · Low</option></select></label><label>Audio backend<select class="backend"><option value="auto">Automatic</option><option value="sdl">SDL</option></select></label></div>
+      <a class="play" aria-disabled="true">Play Chipper <span>→</span></a>
+      <p class="file-status" role="status">Checking game files…</p></div>
+    </article>
+    <article class="game fnac" data-game="fnac3">
+      <div class="art"><div class="letter">III</div></div>
+      <div class="content"><span class="status experimental">Experimental · Intro compatibility</span>
+      <h2>Five Nights at Candy's 3</h2>
+      <p>Original Windows executable. The intro renders, but progression is not yet confirmed.</p>
+      <div class="settings"><label>Engine<select class="mode"><option value="st-jit">ST-JIT · Standard</option><option value="mt-jit">MT-JIT · Experimental</option><option value="st">ST · Interpreter</option><option value="mt">MT · Interpreter</option></select></label><label>Audio<select class="freq"><option value="22050">22,050 Hz · High</option><option value="11025">11,025 Hz · Low</option></select></label><label>Audio backend<select class="backend"><option value="auto">Automatic</option><option value="sdl">SDL</option></select></label></div>
+      <a class="play" aria-disabled="true">Test FNAC 3 <span>→</span></a>
+      <p class="file-status" role="status">Checking game files…</p></div>
+    </article>
+  </div>
+  <aside><strong>Before you test</strong><p>Keep the Python server running. Use one game tab at a time. Click inside the game to enable sound. First boot can take several minutes. If FNAC 3 stalls, return here to try another engine or audio backend. Saves use this browser's local storage and are not guaranteed across ports or browsers.</p></aside>
+</main>
+<footer>BoxedWine 26R2 · Wine 11.0 <a href="https://github.com/danoon2/Boxedwine" target="_blank" rel="noopener">Engine source</a></footer>
+</body>
+</html>

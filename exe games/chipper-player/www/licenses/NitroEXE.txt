@@ -1,0 +1,5 @@
+The ST-JIT engine, HTML, CSS, player assets, JIT placeholder and third-party
+notices here are the unmodified copies from your NitroEXE-Test package.
+The historical NOTICE.txt describes that source package. This smaller launcher
+reads your existing Chipper and Wine archives on your PC. Both archives stay
+in your original folder and are excluded from this download.

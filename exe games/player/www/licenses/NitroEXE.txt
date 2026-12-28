@@ -1,0 +1,5 @@
+The ST-JIT engine, HTML, CSS, player assets, JIT placeholder and third-party
+notices here are the unmodified copies from your NitroEXE-Test package.
+The historical NOTICE.txt describes that source package. This smaller launcher
+reads your existing FNaC 3 and Wine archives on your PC. Neither game nor Wine
+archive is bundled in this launcher. No Chipper archive is accessed.

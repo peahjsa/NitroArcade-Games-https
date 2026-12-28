@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nitro EXE Player</title><style>
+html,body{margin:0;width:100%;height:100%;background:#080a10;color:white;font:16px system-ui}
+#message{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;box-sizing:border-box}
+a{color:#b6c4ff}</style></head><body><div id="message" role="status">Loading game…</div>
+<script>
+(async()=>{
+const msg=document.querySelector('#message');
+const q=new URLSearchParams(location.search);
+const game=q.get('game');
+if(!['chipper','fnac3'].includes(game)){msg.textContent='Choose ?game=chipper or ?game=fnac3';return;}
+if(!window.WebAssembly){msg.textContent='This browser needs WebAssembly.';return;}
+const engine=q.get('engine')==='st'?'st':'st-jit';
+const base=new URL('./',location.href);
+const rootURL=new URL('data/TinyCore15Wine11.0-web.zip',base);
+const gameURL=new URL('data/'+game+'.zip',base);
+try {
+ const check=await fetch(new URL(engine+'/boxedwine.html',base),{method:'HEAD'});
+ if(!check.ok)throw Error('Missing BoxedWine engine: '+engine+'/boxedwine.html');
+} catch(e){msg.textContent='Engine files not found. Copy your original '+engine+'/ folder into this site. '+e.message;return;}
+const p=new URLSearchParams({
+ root:'TinyCore15Wine11.0-web.zip',app:game+'.zip',p:game+'.exe',
+ auto:'true','wine-override':'nomono',
+ rootBase:rootURL.href.slice(0,-encodeURIComponent(rootURL.pathname.split('/').pop()).length),
+ appBase:gameURL.href.slice(0,-encodeURIComponent(gameURL.pathname.split('/').pop()).length),
+ storage:'indexeddb',audioFreq:'22050',audioBackend:'auto'
+});
+const target=new URL(engine+'/boxedwine.html',base);
+target.search=p.toString();
+location.replace(target.href);
+})();
+</script></body></html>

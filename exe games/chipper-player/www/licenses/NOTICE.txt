@@ -1,0 +1,9 @@
+NitroEXE contains BoxedWine 26.1.1 (26R2 build 28), free software under GPL v2 or later.
+Corresponding engine source and build instructions:
+https://github.com/danoon2/Boxedwine/tree/f64bb0bcf24df3cba50a2fce06ee60f9c9631622
+Original web download:
+https://github.com/danoon2/Boxedwine/releases/tag/26.1.1
+Wine 11.0 filesystem revision 67. Wine source:
+https://gitlab.winehq.org/wine/wine
+Other bundled libraries retain their original licenses, included here.
+The included original game is the user-provided EXE. Game rights are held by the respective copyright owners.

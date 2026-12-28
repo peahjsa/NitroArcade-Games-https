@@ -1,0 +1,21 @@
+* { box-sizing: border-box }
+[hidden] { display: none !important }
+html,body { margin:0; width:100%; height:100%; overflow:hidden; background:#000; color:#eff7f6; font:14px/1.4 "Segoe UI",system-ui,sans-serif }
+body { display:flex; flex-direction:column }
+header,.brand,.info { display:flex;align-items:center;gap:12px }
+header { flex:none; justify-content:space-between; padding:13px clamp(12px,2vw,30px); border-bottom:1px solid #243034; background:#101618 }
+.brand { line-height:1.15; white-space:nowrap }
+.brand b { font-size:16px;letter-spacing:.2px }
+.brand small { display:block;font:600 10px/1.6 ui-monospace,monospace;letter-spacing:1.35px;color:#95a8aa }
+.info { min-width:0; color:#deeceb; overflow-wrap:anywhere }
+.dot { flex:none; width:7px;height:7px;border-radius:50%;background:#75edd2;box-shadow:0 0 0 4px #75edd21a; margin-left:4px }
+time { font:13px ui-monospace,Consolas,monospace; color:#9aafb0 }
+button { border:1px solid #405052;border-radius:7px;background:#192223;color:inherit;font:600 13px system-ui;padding:8px 12px;cursor:pointer;white-space:nowrap }
+kbd { margin-left:6px; font:12px ui-monospace,monospace;color:#75edd2 }
+button:hover,button:focus-visible { outline:1px solid #75edd2 }
+.problem .dot {background:#ffb984;box-shadow:0 0 0 4px #ffb98422}
+.problem .info { color:#ffdab8 }
+#stage { flex:auto;min-height:0;position:relative;overflow:hidden;background:black }
+#crop { overflow:hidden;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:100%;height:100% }
+iframe { position:absolute;top:0;left:0;width:100%;height:100%;border:none;transform-origin:0 0;display:block;background:#000 }
+@media (max-width:640px) { .brand div,kbd,time{display:none} header,.info{gap:8px} header{padding:10px 12px} .info{font-size:12px} button{font-size:12px;padding:7px 8px} }

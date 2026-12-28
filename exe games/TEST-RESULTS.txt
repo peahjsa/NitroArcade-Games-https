@@ -1,0 +1,14 @@
+NITROEXE COMPATIBILITY TEST
+Chipper & Sons Lumber Co.: user previously confirmed the same runtime works
+and reported better sound with audioFreq=22050.
+Five Nights at Candy's 3: original user-provided 32-bit Windows EXE.
+ST-JIT, 22050 Hz, automatic backend: booted, displayed first intro dialogue;
+did not advance during a four-minute browser run.
+ST-JIT, 22050 Hz, SDL: booted and displayed the same first dialogue.
+MT-JIT, 22050 Hz, SDL: booted, displayed the same first dialogue.
+Full gameplay, menu, save persistence, and audible quality are not verified.
+ST and MT interpreter modes are available but were not tested with FNAC 3.
+Tests used a local Chromium headless browser on Linux, not the user's PC.
+The audio setting was confirmed in the emulator startup log (22050 Hz,
+two channels with automatic backend). Actual sound was not listened to.
+The two-game launcher and mode/audio URL selection were checked in Chromium.
